@@ -12,3 +12,8 @@ output "igw_id" {
     description = "ID of internet gateway"
     value = aws_internet_gateway.tf_igw.id  
 }
+
+output "az_names" {
+    description = "list of available azs"
+    value = data.aws_availability_zones.azs.names
+}
